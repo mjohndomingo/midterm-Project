@@ -1,0 +1,171 @@
+/*
+
+CSS rules you may need:
+- font-family
+    - Arial, sans-serif
+- line-height
+- color
+- margin
+- padding
+- background-color
+- border-radius
+- border-left
+- border-bottom
+- margin-top
+- padding-left
+- padding-bottom
+- width
+- height
+- margin-bottom
+- font-size
+
+Pseudo classes you may need:
+- :hover
+- :first-letter
+- :nth-child
+
+*/
+
+/* Write your CSS code here */
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+    background: #e8f4f8;
+    color: #333;
+    line-height: 1.6;
+    padding: 20px;
+}
+
+.container {
+    width: 90%;
+    max-width: 900px;
+    margin: 0 auto;
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+}
+main {
+    width: 90%;
+    max-width: 900px;
+    margin: 30px auto;
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+}
+header {
+    background: #3498db;
+    color: white;
+    padding: 10px;
+    text-align: center;
+    border-radius: 5px;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 1.9rem;
+    font-weight: 500;
+}
+section:first-of-type {
+    margin-top: 35px;
+}
+section {
+    padding: 0 40px 35px 55px;
+    border-bottom: 1px solid #eee;
+    position: relative;
+}
+
+section:last-of-type {
+    border-bottom: none;
+}
+section h2 {
+    color: #414141;
+    font-size: 1.35rem;
+    font-weight: 600;
+    margin: 0 0 14px 0;
+    padding: 0 0 6px 15px;
+    position: relative;
+    display: block;
+}
+
+section h2::before {
+    content: '';
+    position: absolute;
+    left: -1px;
+    top: -1px;
+    width: 2px;
+    height: calc(100% + 1px);
+    background: #3498db;
+    border-bottom-left-radius: 2px;
+}
+section h2::after {
+    content: '';
+    position: absolute;
+    left: 1px;
+    bottom: 0;
+    width: 600px;
+    height: 2px;
+    background: #3498db;
+    border-top-left-radius: 2px;
+}
+section p {
+    margin: 0 0 22px 0;
+    font-size: 1rem;
+    color: #444;
+    text-align: justify;
+}
+section p::first-letter {
+    color: #3498db;
+    font-size: 3.5rem;
+    font-weight: bold;
+    line-height: 0.75;
+    margin: 6px 10px 0 0;
+}
+section img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    margin: 22px auto;
+    border-radius: 12px;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.15);
+}
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+    font-size: 0.95rem;
+}
+
+th {
+    background: #3498db;
+    color: white;
+    padding: 13px 16px;
+    text-align: left;
+    font-weight: 600;
+    font-size: 1rem;
+}
+
+td {
+    padding: 11px 16px;
+    border-bottom: 1px solid #eaeaea;
+}
+
+tr:hover {
+    background: #f5fbff;
+    transition: 0.2s ease;
+}
+footer {
+    background: #fff;
+    color: #888;
+    text-align: center;
+    padding: 22px;
+    font-size: 0.88rem;
+    border-top: 1px solid #eee;
+}
